@@ -36,10 +36,17 @@ body {
     transition: background-color var(--transition-speed);
 }
 
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
 /* 2. Card Container */
 .profile-card {
     background-color: var(--card-bg);
-    width: 100%;
+    width: calc(100% - 40px);
     max-width: 380px;
     border-radius: 20px;
     box-shadow: var(--shadow);
@@ -176,4 +183,46 @@ body {
     color: var(--text-primary);
     font-size: 1.2rem;
     transition: all 0.3s;
+}
+
+.badges {
+    width: calc(100% - 40px);
+    max-width: 380px;
+    margin: 0 20px 20px;
+    padding: 20px;
+    border-radius: 20px;
+    background-color: var(--card-bg);
+    box-shadow: var(--shadow);
+    transition: background-color var(--transition-speed);
+}
+
+.badges h2 {
+    margin-bottom: 18px;
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+.badge-group + .badge-group {
+    margin-top: 16px;
+}
+
+.badge-group h3 {
+    margin-bottom: 8px;
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+}
+
+.badge-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.badge {
+    padding: 6px 10px;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 999px;
+    background-color: var(--bg-color);
+    color: var(--text-secondary);
+    font-size: 0.75rem;
 }
